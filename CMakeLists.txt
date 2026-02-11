@@ -19,4 +19,5 @@ list(APPEND LIBRARIES glm::glm)
 
 # main
 add_executable(main src/main.cpp)
+target_include_directories(main PRIVATE include)
 target_link_libraries(main PRIVATE ${LIBRARIES})
